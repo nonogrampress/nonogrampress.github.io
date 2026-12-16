@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de privacidad — Nonogram Press</title>
+  <link rel="icon" type="image/jpeg" href="../../appIcon_red.jpeg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'washi-paper': '#F7F5F0',
+        'washi-card': '#EFECE4',
+        'sumi-ink': '#1C1B19',
+        'on-sumi-ink': '#F7F5F0',
+        'charcoal-muted': '#5C5852',
+        'hanko-red': '#C83E37',
+        'on-hanko-red': '#FFFFFF',
+        'hanko-tint': '#FFEDEA',
+        'ink-border': '#DCD7CD',
+        'sumi-hover': '#32302E',
+        'primary': '#1C1B19',
+        'on-primary': '#F7F5F0',
+        'surface': '#F7F5F0',
+        'on-surface': '#1C1B19',
+        'surface-container': '#EFECE4',
+        'on-surface-variant': '#5C5852',
+        'outline': '#DCD7CD',
+        'accent': '#C83E37',
+        'on-accent': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Lora"', 'sans-serif'],
+        'headline': ['"Lora"', 'sans-serif'],
+        'title': ['"Lora"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Lora:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-washi-paper text-sumi-ink font-body antialiased selection:bg-hanko-red selection:text-on-hanko-red">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="border-b border-ink-border bg-washi-paper">
+      <div class="max-w-[1120px] mx-auto px-lg py-md flex flex-wrap items-center justify-between gap-md">
+        <!-- Left: Logo -->
+        <a href="../../index.html" class="inline-flex items-center gap-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-hanko-red">
+          <img src="../../appIcon_red.jpeg" alt="Nonogram Press logo" class="w-9 h-9 rounded-sm border border-ink-border object-cover shrink-0">
+          <span class="font-headline text-title-md text-sumi-ink tracking-tight">Nonogram Press</span>
+        </a>
+
+        <!-- Center/Right Navigation + Language Switcher -->
+        <div class="flex flex-wrap items-center gap-lg md:gap-xl">
+          <nav aria-label="Primary navigation" class="flex items-center gap-lg">
+            <a href="../../index.html#puzzles" class="font-label text-label-lg text-sumi-ink hover:text-charcoal-muted transition-colors duration-state-change">Rompecabezas</a>
+            <a href="../../index.html#journal" class="font-label text-label-lg text-sumi-ink hover:text-charcoal-muted transition-colors duration-state-change">Diario</a>
+            <a href="index.html" aria-current="page" class="font-label text-label-lg text-sumi-ink underline decoration-hanko-red decoration-2 underline-offset-4">Política de privacidad</a>
+          </nav>
+
+          <div class="flex items-center gap-xs border-l border-ink-border pl-md">
+            <label for="header-lang-select" class="sr-only">Idioma</label>
+            <div class="relative inline-flex items-center">
+              <span class="material-symbols-outlined text-body-sm text-charcoal-muted pointer-events-none absolute left-sm" aria-hidden="true">language</span>
+              <select id="header-lang-select" aria-label="Idioma" class="lang-select appearance-none bg-washi-paper text-sumi-ink border border-ink-border rounded-sm pl-xl pr-xl py-xs font-mono text-mono-sm hover:border-sumi-ink focus:outline-none focus:border-sumi-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hanko-red transition-colors duration-state-change cursor-pointer">
+                <option value="en">EN · English</option>
+                <option value="be">BE · Беларуская</option>
+                <option value="ru">RU · Русский</option>
+                <option value="uk">UK · Українська</option>
+                <option value="pl">PL · Polski</option>
+                <option value="de">DE · Deutsch</option>
+                <option value="fr">FR · Français</option>
+                <option value="es" selected>ES · Español</option>
+                <option value="ja">JA · 日本語</option>
+                <option value="ko">KO · 한국어</option>
+                <option value="zh">ZH · 中文</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <article class="max-w-[740px] mx-auto px-lg py-2xl md:py-3xl">
+
+        <!-- Document Eyebrow -->
+        <div class="flex flex-wrap items-center justify-between gap-sm pb-lg border-b border-ink-border mb-xl">
+          <div class="inline-flex items-center gap-sm">
+            <span class="w-2 h-2 bg-hanko-red rounded-xs inline-block" aria-hidden="true"></span>
+            <span class="font-mono text-mono-sm text-charcoal-muted">LEGAL Y TRANSPARENCIA</span>
+          </div>
+        </div>
+
+        <!-- Document Title, Date & Intro -->
+        <header class="flex flex-col gap-md pb-xl border-b border-ink-border">
+          <div class="flex flex-col gap-sm">
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-sumi-ink text-balance">
+              Política de privacidad
+            </h1>
+            <p class="font-mono text-mono-sm text-charcoal-muted tabular-nums">
+              Última actualización: 15 de diciembre de 2026
+            </p>
+          </div>
+          <p class="font-body text-body-md text-sumi-ink text-pretty">
+            Esta Política de privacidad explica cómo la aplicación móvil Nonogram Press («la Aplicación»), desarrollada y publicada por Yury Bondar («el Desarrollador», «nosotros» o «nuestro»), recopila, utiliza y protege la información cuando utilizas nuestra aplicación móvil y nuestro sitio web.
+          </p>
+        </header>
+
+        <!-- Section 1 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            1. Información que recopilamos
+          </h2>
+          <p class="font-body text-body-md text-sumi-ink text-pretty">
+            No te pedimos crear una cuenta ni proporcionar directamente información personal (como tu nombre, número de teléfono o dirección postal) para jugar a Nonogram Press.
+          </p>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            Sin embargo, al utilizar la Aplicación, determinados datos técnicos pueden recopilarse automáticamente a través de servicios de terceros integrados en la Aplicación:
+          </p>
+          <ul class="list-disc pl-lg flex flex-col gap-sm font-body text-body-md text-sumi-ink">
+            <li class="text-pretty"><strong class="font-semibold">Identificadores del dispositivo:</strong> identificador publicitario (como Google Advertising ID en Android o IDFA en iOS) y parámetros básicos del dispositivo (modelo, versión del sistema operativo, idioma y resolución de pantalla).</li>
+            <li class="text-pretty"><strong class="font-semibold">Información de red y de uso:</strong> dirección IP (utilizada para la detección aproximada del país o región y la entrega de anuncios), registros básicos de diagnóstico y eventos anónimos de interacción publicitaria (como visualizaciones de vídeos recompensados).</li>
+          </ul>
+        </section>
+
+        <!-- Section 2 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            2. Progreso del juego y datos locales
+          </h2>
+          <p class="font-body text-body-md text-sumi-ink text-pretty">
+            Tu progreso en los rompecabezas, ajustes, sellos del juego y estadísticas se almacenan localmente en tu dispositivo. Si el sistema operativo de tu dispositivo admite copias de seguridad automáticas de datos de aplicaciones (como Android Auto Backup o Copia en iCloud de iOS), tu progreso puede guardarse en tu almacenamiento personal en la nube gestionado por Google o Apple de acuerdo con sus respectivas políticas de privacidad.
+          </p>
+        </section>
+
+        <!-- Section 3 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            3. Publicidad y socios externos
+          </h2>
+          <p class="font-body text-body-md text-sumi-ink text-pretty">
+            Nonogram Press se financia mediante anuncios de vídeo recompensados opcionales. Para mostrar anuncios relevantes, medir su rendimiento y prevenir el fraude, la Aplicación utiliza la red <strong class="font-semibold">Yandex Advertising Network</strong> (proporcionada por Yandex).
+          </p>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            El SDK de Yandex Mobile Ads puede recopilar y procesar identificadores técnicos del dispositivo, direcciones IP y datos de interacción con anuncios conforme a la Política de privacidad de Yandex:
+          </p>
+          <ul class="list-disc pl-lg flex flex-col gap-sm font-body text-body-md text-sumi-ink">
+            <li class="text-pretty"><strong class="font-semibold">Política de privacidad de Yandex:</strong> <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs font-medium text-sumi-ink underline decoration-hanko-red decoration-2 underline-offset-4 hover:text-hanko-red transition-colors duration-state-change break-all"><span>yandex.com/legal/confidential/</span><span class="material-symbols-outlined text-body-sm shrink-0" aria-hidden="true">open_in_new</span></a></li>
+          </ul>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            Puedes restablecer o limitar el uso del identificador publicitario de tu dispositivo en cualquier momento desde los ajustes del sistema de tu dispositivo móvil (Ajustes → Privacidad → Anuncios en Android o Ajustes → Privacidad y seguridad → Rastreo en iOS).
+          </p>
+        </section>
+
+        <!-- Section 4 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            4. Comunicaciones con los usuarios
+          </h2>
+          <p class="font-body text-body-md text-sumi-ink text-pretty">
+            Si te pones en contacto con nosotros directamente por correo electrónico para solicitar soporte o enviarnos comentarios, recibiremos tu dirección de correo electrónico y cualquier información que decidas incluir en tu mensaje. Utilizamos estos datos únicamente para responder a tu consulta y resolver problemas técnicos, y no los compartimos con terceros.
+          </p>
+        </section>
+
+        <!-- Section 5 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            5. Conservación y eliminación de datos
+          </h2>
+          <ul class="list-disc pl-lg flex flex-col gap-sm font-body text-body-md text-sumi-ink">
+            <li class="text-pretty"><strong class="font-semibold">Datos locales de la Aplicación:</strong> puedes borrar todo el progreso del juego almacenado localmente en cualquier momento limpiando el almacenamiento de la Aplicación en los ajustes del dispositivo o desinstalando la Aplicación.</li>
+            <li class="text-pretty"><strong class="font-semibold">Correos electrónicos de soporte:</strong> si nos has escrito por correo electrónico y deseas que eliminemos tu correspondencia y tu dirección de correo electrónico de nuestra bandeja de entrada, envía una solicitud de eliminación a la dirección indicada a continuación.</li>
+          </ul>
+        </section>
+
+        <!-- Section 6 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            6. Privacidad de los menores
+          </h2>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            Nonogram Press está dirigido a un público general. No recopilamos conscientemente información personal directamente de menores de 13 años (o de la edad mínima legal aplicable en tu jurisdicción). Si crees que un menor nos ha facilitado información personal por correo electrónico, ponte en contacto con nosotros para que podamos eliminarla de inmediato.
+          </p>
+        </section>
+
+        <!-- Section 7 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            7. Cambios en esta Política de privacidad
+          </h2>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            Podemos actualizar esta Política de privacidad ocasionalmente para reflejar cambios en las funciones de la Aplicación o en los requisitos legales. Cualquier actualización se publicará en esta página modificando la fecha de «Última actualización».
+          </p>
+        </section>
+
+        <!-- Section 8: Contact Us (Highlighted Washi Card) -->
+        <section class="pt-xl">
+          <div class="bg-washi-card border border-ink-border rounded-sm p-xl flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-md">
+              <h2 class="font-headline text-headline-md text-sumi-ink">
+                8. Contacto
+              </h2>
+              <img src="../../appIcon_red.jpeg" alt="Nonogram Press logo" class="w-9 h-9 rounded-sm border border-ink-border object-cover shrink-0">
+            </div>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            Si tienes alguna pregunta, inquietud o solicitud en relación con esta Política de privacidad, ponte en contacto con el Desarrollador:
+          </p>
+          <ul class="list-disc pl-lg flex flex-col gap-sm font-body text-body-md text-sumi-ink">
+            <li class="text-pretty"><strong class="font-semibold">Desarrollador:</strong> Yury Bondar</li>
+            <li class="text-pretty"><strong class="font-semibold">Correo electrónico:</strong> <a href="mailto:nonogrampress@proton.me" class="inline-flex items-center gap-xs font-mono text-body-sm sm:text-body-md break-all text-sumi-ink underline decoration-hanko-red decoration-2 underline-offset-4 hover:text-charcoal-muted transition-colors duration-state-change"><span class="material-symbols-outlined text-body-lg" aria-hidden="true">mail</span><span>nonogrampress@proton.me</span></a></li>
+          </ul>
+          </div>
+        </section>
+
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-ink-border bg-washi-paper">
+      <div class="max-w-[1120px] mx-auto px-lg py-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-md">
+        <p class="font-body text-body-sm text-charcoal-muted">
+          © 2026 Nonogram Press
+        </p>
+
+        <div class="flex flex-wrap items-center gap-lg">
+          <a href="index.html" class="font-body text-body-sm text-sumi-ink underline decoration-hanko-red underline-offset-4">Política de privacidad</a>
+          <a href="mailto:nonogrampress@proton.me" class="font-body text-body-sm text-charcoal-muted hover:text-sumi-ink transition-colors duration-state-change">Correo de soporte</a>
+          <div class="flex items-center gap-xs">
+            <label for="footer-lang-select" class="sr-only">Idioma</label>
+            <div class="relative inline-flex items-center">
+              <span class="material-symbols-outlined text-body-sm text-charcoal-muted pointer-events-none absolute left-sm" aria-hidden="true">language</span>
+              <select id="footer-lang-select" aria-label="Idioma" class="lang-select appearance-none bg-washi-paper text-sumi-ink border border-ink-border rounded-sm pl-xl pr-xl py-xs font-mono text-mono-sm hover:border-sumi-ink focus:outline-none focus:border-sumi-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hanko-red transition-colors duration-state-change cursor-pointer">
+                <option value="en">EN · English</option>
+                <option value="be">BE · Беларуская</option>
+                <option value="ru">RU · Русский</option>
+                <option value="uk">UK · Українська</option>
+                <option value="pl">PL · Polski</option>
+                <option value="de">DE · Deutsch</option>
+                <option value="fr">FR · Français</option>
+                <option value="es" selected>ES · Español</option>
+                <option value="ja">JA · 日本語</option>
+                <option value="ko">KO · 한국어</option>
+                <option value="zh">ZH · 中文</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var langSelects = document.querySelectorAll('.lang-select');
+      langSelects.forEach(function (sel) {
+        sel.addEventListener('change', function () {
+          var lang = sel.value;
+          window.location.href = '../' + lang + '/index.html';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

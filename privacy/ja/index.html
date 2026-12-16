@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー — Nonogram Press</title>
+  <link rel="icon" type="image/jpeg" href="../../appIcon_red.jpeg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'washi-paper': '#F7F5F0',
+        'washi-card': '#EFECE4',
+        'sumi-ink': '#1C1B19',
+        'on-sumi-ink': '#F7F5F0',
+        'charcoal-muted': '#5C5852',
+        'hanko-red': '#C83E37',
+        'on-hanko-red': '#FFFFFF',
+        'hanko-tint': '#FFEDEA',
+        'ink-border': '#DCD7CD',
+        'sumi-hover': '#32302E',
+        'primary': '#1C1B19',
+        'on-primary': '#F7F5F0',
+        'surface': '#F7F5F0',
+        'on-surface': '#1C1B19',
+        'surface-container': '#EFECE4',
+        'on-surface-variant': '#5C5852',
+        'outline': '#DCD7CD',
+        'accent': '#C83E37',
+        'on-accent': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Lora"', 'sans-serif'],
+        'headline': ['"Lora"', 'sans-serif'],
+        'title': ['"Lora"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Lora:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-washi-paper text-sumi-ink font-body antialiased selection:bg-hanko-red selection:text-on-hanko-red">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="border-b border-ink-border bg-washi-paper">
+      <div class="max-w-[1120px] mx-auto px-lg py-md flex flex-wrap items-center justify-between gap-md">
+        <!-- Left: Logo -->
+        <a href="../../index.html" class="inline-flex items-center gap-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-hanko-red">
+          <img src="../../appIcon_red.jpeg" alt="Nonogram Press logo" class="w-9 h-9 rounded-sm border border-ink-border object-cover shrink-0">
+          <span class="font-headline text-title-md text-sumi-ink tracking-tight">Nonogram Press</span>
+        </a>
+
+        <!-- Center/Right Navigation + Language Switcher -->
+        <div class="flex flex-wrap items-center gap-lg md:gap-xl">
+          <nav aria-label="Primary navigation" class="flex items-center gap-lg">
+            <a href="../../index.html#puzzles" class="font-label text-label-lg text-sumi-ink hover:text-charcoal-muted transition-colors duration-state-change">パズル</a>
+            <a href="../../index.html#journal" class="font-label text-label-lg text-sumi-ink hover:text-charcoal-muted transition-colors duration-state-change">ジャーナル</a>
+            <a href="index.html" aria-current="page" class="font-label text-label-lg text-sumi-ink underline decoration-hanko-red decoration-2 underline-offset-4">プライバシーポリシー</a>
+          </nav>
+
+          <div class="flex items-center gap-xs border-l border-ink-border pl-md">
+            <label for="header-lang-select" class="sr-only">言語</label>
+            <div class="relative inline-flex items-center">
+              <span class="material-symbols-outlined text-body-sm text-charcoal-muted pointer-events-none absolute left-sm" aria-hidden="true">language</span>
+              <select id="header-lang-select" aria-label="言語" class="lang-select appearance-none bg-washi-paper text-sumi-ink border border-ink-border rounded-sm pl-xl pr-xl py-xs font-mono text-mono-sm hover:border-sumi-ink focus:outline-none focus:border-sumi-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hanko-red transition-colors duration-state-change cursor-pointer">
+                <option value="en">EN · English</option>
+                <option value="be">BE · Беларуская</option>
+                <option value="ru">RU · Русский</option>
+                <option value="uk">UK · Українська</option>
+                <option value="pl">PL · Polski</option>
+                <option value="de">DE · Deutsch</option>
+                <option value="fr">FR · Français</option>
+                <option value="es">ES · Español</option>
+                <option value="ja" selected>JA · 日本語</option>
+                <option value="ko">KO · 한국어</option>
+                <option value="zh">ZH · 中文</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <article class="max-w-[740px] mx-auto px-lg py-2xl md:py-3xl">
+
+        <!-- Document Eyebrow -->
+        <div class="flex flex-wrap items-center justify-between gap-sm pb-lg border-b border-ink-border mb-xl">
+          <div class="inline-flex items-center gap-sm">
+            <span class="w-2 h-2 bg-hanko-red rounded-xs inline-block" aria-hidden="true"></span>
+            <span class="font-mono text-mono-sm text-charcoal-muted">法務と透明性</span>
+          </div>
+        </div>
+
+        <!-- Document Title, Date & Intro -->
+        <header class="flex flex-col gap-md pb-xl border-b border-ink-border">
+          <div class="flex flex-col gap-sm">
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-sumi-ink text-balance">
+              プライバシーポリシー
+            </h1>
+            <p class="font-mono text-mono-sm text-charcoal-muted tabular-nums">
+              最終更新日： 2026年12月15日
+            </p>
+          </div>
+          <p class="font-body text-body-md text-sumi-ink text-pretty">
+            本プライバシーポリシーは、Yury Bondar（以下「開発者」または「当方」）が開発・提供するモバイルアプリケーション Nonogram Press（以下「本アプリ」）および関連ウェブサイトのご利用にあたり、情報がどのように収集、使用、保護されるかを説明するものです。
+          </p>
+        </header>
+
+        <!-- Section 1 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            1. 収集する情報
+          </h2>
+          <p class="font-body text-body-md text-sumi-ink text-pretty">
+            本アプリをプレイするために、アカウントの作成や個人情報（氏名、電話番号、住所など）の直接的な提供は必要ありません。
+          </p>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            ただし、本アプリのご利用時に、本アプリに組み込まれた第三者サービスによって以下の技術データが自動的に収集される場合があります。
+          </p>
+          <ul class="list-disc pl-lg flex flex-col gap-sm font-body text-body-md text-sumi-ink">
+            <li class="text-pretty"><strong class="font-semibold">デバイス識別子：</strong> 広告ID（AndroidのGoogle広告ID、iOSのIDFAなど）および基本的な端末情報（機種モデル、OSバージョン、言語設定、画面解像度）。</li>
+            <li class="text-pretty"><strong class="font-semibold">ネットワークおよび利用状況に関する情報：</strong> IPアドレス（おおよその国・地域の判定および広告配信のために使用）、基本的な診断ログ、および広告との匿名のインタラクション情報（リワード動画の視聴など）。</li>
+          </ul>
+        </section>
+
+        <!-- Section 2 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            2. ゲームの進行状況とローカルデータ
+          </h2>
+          <p class="font-body text-body-md text-sumi-ink text-pretty">
+            パズルの進行状況、設定、ゲーム内のスタンプ（印章）、および統計データは、お使いの端末内にローカル保存されます。お使いの端末のOSがアプリデータの自動バックアップ（Android Auto BackupやiOSのiCloudバックアップなど）に対応している場合、GoogleまたはAppleの各プライバシーポリシーに基づき、ご自身のクラウドストレージに進行状況がバックアップされることがあります。
+          </p>
+        </section>
+
+        <!-- Section 3 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            3. 広告配信および第三者パートナー
+          </h2>
+          <p class="font-body text-body-md text-sumi-ink text-pretty">
+            本アプリは、任意で視聴できるリワード動画広告によって運営されています。適切な広告の表示、広告効果の測定、および不正防止のため、本アプリは <strong class="font-semibold">Yandex Advertising Network</strong>（Yandex社提供）を利用しています。
+          </p>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            Yandex Mobile Ads SDKは、Yandexのプライバシーポリシーに従い、技術的なデバイス識別子、IPアドレス、および広告インタラクションデータを収集・処理する場合があります。
+          </p>
+          <ul class="list-disc pl-lg flex flex-col gap-sm font-body text-body-md text-sumi-ink">
+            <li class="text-pretty"><strong class="font-semibold">Yandex プライバシーポリシー：</strong> <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs font-medium text-sumi-ink underline decoration-hanko-red decoration-2 underline-offset-4 hover:text-hanko-red transition-colors duration-state-change break-all"><span>yandex.com/legal/confidential/</span><span class="material-symbols-outlined text-body-sm shrink-0" aria-hidden="true">open_in_new</span></a></li>
+          </ul>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            お使いの端末のシステム設定（Androidでは 設定 → プライバシー → 広告、iOSでは 設定 → プライバシーとセキュリティ → トラッキング）から、いつでも広告IDのリセットや利用制限を行うことができます。
+          </p>
+        </section>
+
+        <!-- Section 4 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            4. お問い合わせ時の情報
+          </h2>
+          <p class="font-body text-body-md text-sumi-ink text-pretty">
+            サポートやフィードバックのためにメールで直接ご連絡いただいた場合、当方は送信元のメールアドレスおよびメッセージ内に記載された情報を受け取ります。これらの情報は、お問い合わせへの回答および技術的な問題の解決のみを目的として使用し、第三者に提供することはありません。
+          </p>
+        </section>
+
+        <!-- Section 5 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            5. データの保持と削除
+          </h2>
+          <ul class="list-disc pl-lg flex flex-col gap-sm font-body text-body-md text-sumi-ink">
+            <li class="text-pretty"><strong class="font-semibold">本アプリのローカルデータ：</strong> 端末の設定から本アプリのストレージを消去するか、本アプリをアンインストールすることで、ローカルに保存されたすべての進行状況をいつでも削除できます。</li>
+            <li class="text-pretty"><strong class="font-semibold">サポートメール：</strong> メールでお問い合わせいただいた後、やり取りの履歴およびメールアドレスの削除をご希望の場合は、下記のメールアドレスまで削除依頼をお送りください。</li>
+          </ul>
+        </section>
+
+        <!-- Section 6 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            6. お子様のプライバシー
+          </h2>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            本アプリは一般ユーザーを対象としています。13歳未満（またはお住まいの法域における法定最低年齢未満）のお子様から意図的に個人情報を直接収集することはありません。お子様がメールを通じて個人情報を送信したと思われる場合は、速やかに削除いたしますので当方までご連絡ください。
+          </p>
+        </section>
+
+        <!-- Section 7 -->
+        <section class="py-xl border-b border-ink-border flex flex-col gap-md">
+          <h2 class="font-headline text-headline-md text-sumi-ink">
+            7. 本プライバシーポリシーの変更
+          </h2>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            本アプリの機能変更や法令上の要件に応じて、本プライバシーポリシーを随時更新することがあります。更新内容は「最終更新日」を改訂のうえ、本ページに掲載いたします。
+          </p>
+        </section>
+
+        <!-- Section 8: Contact Us (Highlighted Washi Card) -->
+        <section class="pt-xl">
+          <div class="bg-washi-card border border-ink-border rounded-sm p-xl flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-md">
+              <h2 class="font-headline text-headline-md text-sumi-ink">
+                8. お問い合わせ窓口
+              </h2>
+              <img src="../../appIcon_red.jpeg" alt="Nonogram Press logo" class="w-9 h-9 rounded-sm border border-ink-border object-cover shrink-0">
+            </div>
+          <p class="font-body text-body-md text-charcoal-muted text-pretty">
+            本プライバシーポリシーに関するご質問、ご相談、またはリクエストがございましたら、開発者までご連絡ください。
+          </p>
+          <ul class="list-disc pl-lg flex flex-col gap-sm font-body text-body-md text-sumi-ink">
+            <li class="text-pretty"><strong class="font-semibold">開発者：</strong> Yury Bondar</li>
+            <li class="text-pretty"><strong class="font-semibold">メールアドレス：</strong> <a href="mailto:nonogrampress@proton.me" class="inline-flex items-center gap-xs font-mono text-body-sm sm:text-body-md break-all text-sumi-ink underline decoration-hanko-red decoration-2 underline-offset-4 hover:text-charcoal-muted transition-colors duration-state-change"><span class="material-symbols-outlined text-body-lg" aria-hidden="true">mail</span><span>nonogrampress@proton.me</span></a></li>
+          </ul>
+          </div>
+        </section>
+
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-ink-border bg-washi-paper">
+      <div class="max-w-[1120px] mx-auto px-lg py-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-md">
+        <p class="font-body text-body-sm text-charcoal-muted">
+          © 2026 Nonogram Press
+        </p>
+
+        <div class="flex flex-wrap items-center gap-lg">
+          <a href="index.html" class="font-body text-body-sm text-sumi-ink underline decoration-hanko-red underline-offset-4">プライバシーポリシー</a>
+          <a href="mailto:nonogrampress@proton.me" class="font-body text-body-sm text-charcoal-muted hover:text-sumi-ink transition-colors duration-state-change">サポートメール</a>
+          <div class="flex items-center gap-xs">
+            <label for="footer-lang-select" class="sr-only">言語</label>
+            <div class="relative inline-flex items-center">
+              <span class="material-symbols-outlined text-body-sm text-charcoal-muted pointer-events-none absolute left-sm" aria-hidden="true">language</span>
+              <select id="footer-lang-select" aria-label="言語" class="lang-select appearance-none bg-washi-paper text-sumi-ink border border-ink-border rounded-sm pl-xl pr-xl py-xs font-mono text-mono-sm hover:border-sumi-ink focus:outline-none focus:border-sumi-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hanko-red transition-colors duration-state-change cursor-pointer">
+                <option value="en">EN · English</option>
+                <option value="be">BE · Беларуская</option>
+                <option value="ru">RU · Русский</option>
+                <option value="uk">UK · Українська</option>
+                <option value="pl">PL · Polski</option>
+                <option value="de">DE · Deutsch</option>
+                <option value="fr">FR · Français</option>
+                <option value="es">ES · Español</option>
+                <option value="ja" selected>JA · 日本語</option>
+                <option value="ko">KO · 한국어</option>
+                <option value="zh">ZH · 中文</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var langSelects = document.querySelectorAll('.lang-select');
+      langSelects.forEach(function (sel) {
+        sel.addEventListener('change', function () {
+          var lang = sel.value;
+          window.location.href = '../' + lang + '/index.html';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
